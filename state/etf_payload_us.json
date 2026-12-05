@@ -1,81 +1,142 @@
 {
   "us": {
     "market": "us",
-    "generated_at": "2026-11-28T07:43:25.036540+00:00",
+    "generated_at": "2026-12-05T07:40:40.250456+00:00",
     "benchmark_ok": true,
     "menu": [
       {
         "category": "기타",
-        "label": "A0/B0/C8",
-        "count": 8
+        "label": "A0/B0/C11",
+        "count": 11
       },
       {
         "category": "바이오/헬스",
-        "label": "A0/B0/C3",
-        "count": 3
+        "label": "A0/B0/C4",
+        "count": 4
       },
       {
         "category": "지수/광범위",
+        "label": "A0/B0/C4",
+        "count": 4
+      },
+      {
+        "category": "금융",
+        "label": "A0/B0/C1",
+        "count": 1
+      },
+      {
+        "category": "부동산/리츠",
         "label": "A0/B0/C1",
         "count": 1
       }
     ],
     "categories": {
+      "지수/광범위": [
+        {
+          "ticker": "SPLV",
+          "name": "Invesco S&P 500 Low Volatility ETF",
+          "tier": "C",
+          "score": 74.8,
+          "lev": 1.0
+        },
+        {
+          "ticker": "NOBL",
+          "name": "ProShares S&P 500 Dividend Aristocrats ETF",
+          "tier": "C",
+          "score": 71.8,
+          "lev": 1.0
+        },
+        {
+          "ticker": "SPYD",
+          "name": "State Street SPDR Portfolio S&P 500 High Div",
+          "tier": "C",
+          "score": 48.7,
+          "lev": 1.0
+        },
+        {
+          "ticker": "SPHD",
+          "name": "Invesco S&P 500 High Dividend Low Volatility",
+          "tier": "C",
+          "score": 47.5,
+          "lev": 1.0
+        }
+      ],
       "기타": [
         {
           "ticker": "XLP",
           "name": "State Street Consumer Staples Select Sector ",
           "tier": "C",
-          "score": 81.1,
-          "lev": 1.0
-        },
-        {
-          "ticker": "VDC",
-          "name": "Vanguard Consumer Staples ETF",
-          "tier": "C",
-          "score": 69.9,
-          "lev": 1.0
-        },
-        {
-          "ticker": "IYK",
-          "name": "iShares U.S. Consumer Staples ETF",
-          "tier": "C",
-          "score": 69.3,
-          "lev": 1.0
-        },
-        {
-          "ticker": "XRT",
-          "name": "State Street SPDR S&P Retail ETF",
-          "tier": "C",
-          "score": 55.2,
-          "lev": 1.0
-        },
-        {
-          "ticker": "XLU",
-          "name": "State Street Utilities Select Sector SPDR ET",
-          "tier": "C",
-          "score": 54.2,
-          "lev": 1.0
-        },
-        {
-          "ticker": "HDV",
-          "name": "iShares Core High Dividend ETF",
-          "tier": "C",
-          "score": 52.1,
+          "score": 69.2,
           "lev": 1.0
         },
         {
           "ticker": "SDY",
           "name": "State Street SPDR S&P Dividend ETF",
           "tier": "C",
-          "score": 45.7,
+          "score": 66.0,
+          "lev": 1.0
+        },
+        {
+          "ticker": "FVD",
+          "name": "First Trust VL Dividend",
+          "tier": "C",
+          "score": 65.8,
+          "lev": 1.0
+        },
+        {
+          "ticker": "VDC",
+          "name": "Vanguard Consumer Staples ETF",
+          "tier": "C",
+          "score": 63.2,
           "lev": 1.0
         },
         {
           "ticker": "FTCS",
           "name": "First Trust Capital Strength ETF",
           "tier": "C",
-          "score": 41.0,
+          "score": 61.4,
+          "lev": 1.0
+        },
+        {
+          "ticker": "HDV",
+          "name": "iShares Core High Dividend ETF",
+          "tier": "C",
+          "score": 60.1,
+          "lev": 1.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "State Street Utilities Select Sector SPDR ET",
+          "tier": "C",
+          "score": 57.9,
+          "lev": 1.0
+        },
+        {
+          "ticker": "ITB",
+          "name": "iShares U.S. Home Construction ETF",
+          "tier": "C",
+          "score": 56.5,
+          "lev": 1.0
+        },
+        {
+          "ticker": "VPU",
+          "name": "Vanguard Utilities ETF",
+          "tier": "C",
+          "score": 54.9,
+          "lev": 1.0
+        },
+        {
+          "ticker": "IYK",
+          "name": "iShares U.S. Consumer Staples ETF",
+          "tier": "C",
+          "score": 51.7,
+          "lev": 1.0
+        },
+        {
+          "ticker": "FDL",
+          "name": "First Trust Morningstar ETF",
+          "tier": "C",
+          "score": 47.0,
           "lev": 1.0
         }
       ],
@@ -84,7 +145,7 @@
           "ticker": "XLV",
           "name": "State Street Health Care Select Sector SPDR ",
           "tier": "C",
-          "score": 65.3,
+          "score": 64.1,
           "lev": 1.0
         },
         {
@@ -95,36 +156,61 @@
           "lev": 1.0
         },
         {
+          "ticker": "IXJ",
+          "name": "iShares Global Healthcare ETF",
+          "tier": "C",
+          "score": 61.7,
+          "lev": 1.0
+        },
+        {
           "ticker": "IHI",
           "name": "iShares U.S. Medical Devices ETF",
           "tier": "C",
-          "score": 47.6,
+          "score": 44.0,
           "lev": 1.0
         }
       ],
-      "지수/광범위": [
+      "부동산/리츠": [
         {
-          "ticker": "SPLV",
-          "name": "Invesco S&P 500 Low Volatility ETF",
+          "ticker": "DFAR",
+          "name": "Dimensional US Real Estate ETF",
           "tier": "C",
-          "score": 64.1,
+          "score": 55.0,
+          "lev": 1.0
+        }
+      ],
+      "금융": [
+        {
+          "ticker": "KIE",
+          "name": "State Street SPDR S&P Insurance ETF",
+          "tier": "C",
+          "score": 32.1,
           "lev": 1.0
         }
       ]
     },
     "tickers": [
-      "XLP",
-      "VDC",
-      "IYK",
-      "XLV",
       "SPLV",
-      "PPH",
-      "XRT",
-      "XLU",
-      "HDV",
-      "IHI",
+      "NOBL",
+      "XLP",
       "SDY",
-      "FTCS"
+      "FVD",
+      "XLV",
+      "VDC",
+      "PPH",
+      "IXJ",
+      "FTCS",
+      "HDV",
+      "XLU",
+      "ITB",
+      "DFAR",
+      "VPU",
+      "IYK",
+      "SPYD",
+      "SPHD",
+      "FDL",
+      "IHI",
+      "KIE"
     ]
   }
 }
