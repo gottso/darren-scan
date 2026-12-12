@@ -1,48 +1,46 @@
 {
   "market": "kr",
-  "date": "2026-12-05",
-  "total": 12,
+  "date": "2026-12-12",
+  "total": 15,
   "sectors": [
-    {
-      "name": "Basic Materials",
-      "tickers": [
-        "051630.KS"
-      ]
-    },
     {
       "name": "Industrials",
       "tickers": [
-        "109610.KQ",
-        "277810.KQ",
-        "089590.KS"
+        "129920.KQ",
+        "034730.KS",
+        "028050.KS",
+        "011200.KS"
       ]
     },
     {
       "name": "Technology",
       "tickers": [
-        "211270.KQ",
-        "209640.KQ"
+        "150900.KQ",
+        "203650.KQ",
+        "036710.KQ",
+        "356860.KQ",
+        "077500.KS",
+        "024850.KQ",
+        "368770.KQ"
       ]
     },
     {
-      "name": "미분류",
+      "name": "Basic Materials",
       "tickers": [
-        "218410.KQ",
-        "073490.KQ"
+        "121600.KQ"
       ]
     },
     {
       "name": "Consumer Defensive",
       "tickers": [
         "241710.KQ",
-        "192820.KS",
-        "003230.KS"
+        "192820.KS"
       ]
     },
     {
-      "name": "Consumer Cyclical",
+      "name": "Financial Services",
       "tickers": [
-        "251970.KQ"
+        "032830.KS"
       ]
     }
   ]
