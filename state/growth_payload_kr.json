@@ -1,46 +1,66 @@
 {
   "market": "kr",
-  "date": "2026-12-12",
-  "total": 15,
+  "date": "2026-12-19",
+  "total": 30,
   "sectors": [
-    {
-      "name": "Industrials",
-      "tickers": [
-        "129920.KQ",
-        "034730.KS",
-        "028050.KS",
-        "011200.KS"
-      ]
-    },
     {
       "name": "Technology",
       "tickers": [
-        "150900.KQ",
+        "263860.KQ",
         "203650.KQ",
         "036710.KQ",
-        "356860.KQ",
-        "077500.KS",
-        "024850.KQ",
-        "368770.KQ"
-      ]
-    },
-    {
-      "name": "Basic Materials",
-      "tickers": [
-        "121600.KQ"
-      ]
-    },
-    {
-      "name": "Consumer Defensive",
-      "tickers": [
-        "241710.KQ",
-        "192820.KS"
+        "389500.KQ",
+        "466100.KQ",
+        "232680.KQ",
+        "024840.KQ",
+        "211270.KQ",
+        "000500.KS",
+        "010170.KQ",
+        "377300.KS"
       ]
     },
     {
       "name": "Financial Services",
       "tickers": [
-        "032830.KS"
+        "085620.KS",
+        "039490.KS",
+        "032830.KS",
+        "005940.KS",
+        "016360.KS"
+      ]
+    },
+    {
+      "name": "Industrials",
+      "tickers": [
+        "030530.KQ",
+        "125490.KQ",
+        "277810.KQ",
+        "454910.KS",
+        "019210.KQ",
+        "090360.KQ",
+        "443060.KS",
+        "011200.KS"
+      ]
+    },
+    {
+      "name": "미분류",
+      "tickers": [
+        "138080.KQ",
+        "059120.KQ",
+        "083450.KQ"
+      ]
+    },
+    {
+      "name": "Consumer Cyclical",
+      "tickers": [
+        "065350.KQ"
+      ]
+    },
+    {
+      "name": "Consumer Defensive",
+      "tickers": [
+        "257720.KQ",
+        "192820.KS"
       ]
     }
   ]
