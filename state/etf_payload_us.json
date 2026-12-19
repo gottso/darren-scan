@@ -1,53 +1,62 @@
 {
   "us": {
     "market": "us",
-    "generated_at": "2026-12-12T14:48:55.468388+00:00",
+    "generated_at": "2026-12-19T05:04:32.801281+00:00",
     "benchmark_ok": true,
     "menu": [
       {
-        "category": "기타",
+        "category": "국가/신흥",
+        "label": "A1/B0/C0",
+        "count": 1
+      },
+      {
+        "category": "부동산/리츠",
         "label": "A0/B0/C2",
         "count": 2
       },
       {
         "category": "바이오/헬스",
-        "label": "A0/B0/C2",
-        "count": 2
+        "label": "A0/B0/C1",
+        "count": 1
       },
       {
         "category": "채권/금리",
-        "label": "A0/B0/C2",
-        "count": 2
-      },
-      {
-        "category": "국가/신흥",
         "label": "A0/B0/C1",
         "count": 1
       }
     ],
     "categories": {
-      "바이오/헬스": [
-        {
-          "ticker": "IXJ",
-          "name": "iShares Global Healthcare ETF",
-          "tier": "C",
-          "score": 71.5,
-          "lev": 1.0
-        },
-        {
-          "ticker": "PPH",
-          "name": "VanEck Pharmaceutical ETF",
-          "tier": "C",
-          "score": 69.2,
-          "lev": 1.0
-        }
-      ],
       "국가/신흥": [
         {
           "ticker": "INDA",
           "name": "iShares MSCI India ETF",
+          "tier": "A",
+          "score": 85.3,
+          "lev": 1.0
+        }
+      ],
+      "바이오/헬스": [
+        {
+          "ticker": "IBB",
+          "name": "iShares Biotechnology ETF",
           "tier": "C",
-          "score": 63.2,
+          "score": 71.3,
+          "lev": 1.0
+        }
+      ],
+      "부동산/리츠": [
+        {
+          "ticker": "XLRE",
+          "name": "State Street Real Estate Select Sector SPDR ",
+          "tier": "C",
+          "score": 58.4,
+          "lev": 1.0
+        },
+        {
+          "ticker": "VNQ",
+          "name": "Vanguard Real Estate ETF",
+          "tier": "C",
+          "score": 56.9,
           "lev": 1.0
         }
       ],
@@ -56,42 +65,17 @@
           "ticker": "ZROZ",
           "name": "PIMCO 25  Year Zero Coupon U.S. Treasury Ind",
           "tier": "C",
-          "score": 52.9,
-          "lev": 1.0
-        },
-        {
-          "ticker": "EDV",
-          "name": "Vanguard Extended Duration Treasury ETF",
-          "tier": "C",
-          "score": 38.8,
-          "lev": 1.0
-        }
-      ],
-      "기타": [
-        {
-          "ticker": "VDC",
-          "name": "Vanguard Consumer Staples ETF",
-          "tier": "C",
-          "score": 50.2,
-          "lev": 1.0
-        },
-        {
-          "ticker": "XLP",
-          "name": "State Street Consumer Staples Select Sector ",
-          "tier": "C",
-          "score": 49.6,
+          "score": 43.3,
           "lev": 1.0
         }
       ]
     },
     "tickers": [
-      "IXJ",
-      "PPH",
       "INDA",
-      "ZROZ",
-      "VDC",
-      "XLP",
-      "EDV"
+      "IBB",
+      "XLRE",
+      "VNQ",
+      "ZROZ"
     ]
   }
 }
