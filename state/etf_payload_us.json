@@ -1,46 +1,41 @@
 {
   "us": {
     "market": "us",
-    "generated_at": "2026-12-19T05:04:32.801281+00:00",
+    "generated_at": "2026-12-26T05:48:46.299558+00:00",
     "benchmark_ok": true,
     "menu": [
-      {
-        "category": "국가/신흥",
-        "label": "A1/B0/C0",
-        "count": 1
-      },
       {
         "category": "부동산/리츠",
         "label": "A0/B0/C2",
         "count": 2
       },
       {
-        "category": "바이오/헬스",
+        "category": "국가/신흥",
         "label": "A0/B0/C1",
         "count": 1
       },
       {
-        "category": "채권/금리",
+        "category": "바이오/헬스",
         "label": "A0/B0/C1",
         "count": 1
       }
     ],
     "categories": {
-      "국가/신흥": [
-        {
-          "ticker": "INDA",
-          "name": "iShares MSCI India ETF",
-          "tier": "A",
-          "score": 85.3,
-          "lev": 1.0
-        }
-      ],
       "바이오/헬스": [
         {
           "ticker": "IBB",
           "name": "iShares Biotechnology ETF",
           "tier": "C",
-          "score": 71.3,
+          "score": 81.8,
+          "lev": 1.0
+        }
+      ],
+      "국가/신흥": [
+        {
+          "ticker": "INDA",
+          "name": "iShares MSCI India ETF",
+          "tier": "C",
+          "score": 59.1,
           "lev": 1.0
         }
       ],
@@ -49,33 +44,23 @@
           "ticker": "XLRE",
           "name": "State Street Real Estate Select Sector SPDR ",
           "tier": "C",
-          "score": 58.4,
+          "score": 55.5,
           "lev": 1.0
         },
         {
           "ticker": "VNQ",
           "name": "Vanguard Real Estate ETF",
           "tier": "C",
-          "score": 56.9,
-          "lev": 1.0
-        }
-      ],
-      "채권/금리": [
-        {
-          "ticker": "ZROZ",
-          "name": "PIMCO 25  Year Zero Coupon U.S. Treasury Ind",
-          "tier": "C",
-          "score": 43.3,
+          "score": 49.8,
           "lev": 1.0
         }
       ]
     },
     "tickers": [
-      "INDA",
       "IBB",
+      "INDA",
       "XLRE",
-      "VNQ",
-      "ZROZ"
+      "VNQ"
     ]
   }
 }
