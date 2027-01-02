@@ -1,6 +1,111 @@
 {
   "market": "us",
-  "date": "2026-12-26",
-  "total": 0,
-  "sectors": []
+  "date": "2027-01-02",
+  "total": 59,
+  "sectors": [
+    {
+      "name": "Industrials",
+      "tickers": [
+        "EROC",
+        "HAWK",
+        "TH",
+        "AXON",
+        "AMSC",
+        "SPCX",
+        "MTZ",
+        "TIC",
+        "ARXS",
+        "CXW",
+        "CHRW",
+        "PWR",
+        "ATI",
+        "TEX"
+      ]
+    },
+    {
+      "name": "Technology",
+      "tickers": [
+        "IONQ",
+        "BLZE",
+        "LSCC",
+        "YOU",
+        "NET",
+        "U",
+        "VIA",
+        "CSQR",
+        "ZETA",
+        "NAVN",
+        "STX",
+        "WDC",
+        "CRWD",
+        "SHOP",
+        "P",
+        "MPWR",
+        "APPN",
+        "RSKD",
+        "IOT",
+        "PANW",
+        "ANET",
+        "NTAP",
+        "AVGO",
+        "PLTR"
+      ]
+    },
+    {
+      "name": "Healthcare",
+      "tickers": [
+        "BBNX",
+        "GH",
+        "BTSG",
+        "GKOS",
+        "HNGE",
+        "AXGN",
+        "XERS"
+      ]
+    },
+    {
+      "name": "Communication Services",
+      "tickers": [
+        "GENI",
+        "EVC",
+        "APP",
+        "LFTO",
+        "GTN"
+      ]
+    },
+    {
+      "name": "Financial Services",
+      "tickers": [
+        "LIFE"
+      ]
+    },
+    {
+      "name": "Energy",
+      "tickers": [
+        "SEI"
+      ]
+    },
+    {
+      "name": "Basic Materials",
+      "tickers": [
+        "EXK",
+        "NUE"
+      ]
+    },
+    {
+      "name": "Utilities",
+      "tickers": [
+        "MWH",
+        "TLN"
+      ]
+    },
+    {
+      "name": "Consumer Cyclical",
+      "tickers": [
+        "HSAI",
+        "SE",
+        "CHA"
+      ]
+    }
+  ]
 }
